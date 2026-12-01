@@ -1,0 +1,3139 @@
+{
+ "summary": {
+  "n_predictors": 201,
+  "n_pass": 60,
+  "n_fail": 141,
+  "median_R_all": 0.3881547014232204,
+  "holds_rate_all": 0.39800995024875624,
+  "O1_meanR_pass": 0.38901339290528,
+  "O1_meanR_fail": 0.440340772630225,
+  "O1_diff": -0.051327379724945,
+  "O1_ci95": [
+   -0.1966603275844908,
+   0.0935008085278499
+  ],
+  "O1_holds_rate_pass": 0.31666666666666665,
+  "O1_holds_rate_fail": 0.4326241134751773,
+  "O2_spearman_dsr_z": -0.0153834786463721,
+  "O2_spearman_t_is": -0.025102704300280776,
+  "O2_diff_ci95": [
+   -0.023265837296897355,
+   0.04251559414457913
+  ],
+  "O3_placebos": 114,
+  "O3_fail_rate": 0.8596491228070176,
+  "flag_counts": {
+   "C3_overfit_or_no_edge": 137,
+   "C4_in_sample_decay": 12
+  },
+  "O1_met": false,
+  "O2_adds_info": false,
+  "O3_met": true
+ },
+ "rows": [
+  {
+   "signal": "AbnormalAccruals",
+   "year": 2001,
+   "n_is": 246,
+   "n_post": 288,
+   "t_is": 4.818918564274771,
+   "dsr": 0.9890937637717702,
+   "dsr_z": 2.2936176189009343,
+   "n_trials": 105,
+   "verdict": "PASS",
+   "flags": [],
+   "R": -0.19825290743578494,
+   "holds": false
+  },
+  {
+   "signal": "Accruals",
+   "year": 1996,
+   "n_is": 360,
+   "n_post": 348,
+   "t_is": 6.694603120037584,
+   "dsr": 0.9999157490875863,
+   "dsr_z": 3.762086383937549,
+   "n_trials": 62,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.13516015295714712,
+   "holds": false
+  },
+  {
+   "signal": "AccrualsBM",
+   "year": 2004,
+   "n_is": 228,
+   "n_post": 252,
+   "t_is": 4.9906746970272104,
+   "dsr": 0.9838142297113631,
+   "dsr_z": 2.1397924879473904,
+   "n_trials": 139,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.48746557881019476,
+   "holds": false
+  },
+  {
+   "signal": "AM",
+   "year": 1992,
+   "n_is": 336,
+   "n_post": 396,
+   "t_is": 3.547851950588484,
+   "dsr": 0.9237921358514083,
+   "dsr_z": 1.4310505492670453,
+   "n_trials": 37,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7101819099501895,
+   "holds": true
+  },
+  {
+   "signal": "AnnouncementReturn",
+   "year": 1996,
+   "n_is": 192,
+   "n_post": 348,
+   "t_is": 12.510354541570546,
+   "dsr": 0.9999999999999685,
+   "dsr_z": 7.501778740939617,
+   "n_trials": 62,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.7054429368911742,
+   "holds": true
+  },
+  {
+   "signal": "AssetGrowth",
+   "year": 2008,
+   "n_is": 432,
+   "n_post": 204,
+   "t_is": 7.758577633263552,
+   "dsr": 0.9999999985037052,
+   "dsr_z": 5.932004211047439,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.322045724457411,
+   "holds": false
+  },
+  {
+   "signal": "BetaLiquidityPS",
+   "year": 2003,
+   "n_is": 384,
+   "n_post": 264,
+   "t_is": 1.7613864987677343,
+   "dsr": 0.20194079160785638,
+   "dsr_z": -0.834708981950834,
+   "n_trials": 119,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.06687336432724941,
+   "holds": false
+  },
+  {
+   "signal": "BetaTailRisk",
+   "year": 2014,
+   "n_is": 576,
+   "n_post": 132,
+   "t_is": 3.312903563591376,
+   "dsr": 0.6563069398747605,
+   "dsr_z": 0.4024048241723202,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.8253740626437351,
+   "holds": true
+  },
+  {
+   "signal": "betaVIX",
+   "year": 2006,
+   "n_is": 179,
+   "n_post": 228,
+   "t_is": 3.575683972607739,
+   "dsr": 0.799000196952333,
+   "dsr_z": 0.8380553712704201,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.08828322802203321,
+   "holds": false
+  },
+  {
+   "signal": "BM",
+   "year": 1980,
+   "n_is": 180,
+   "n_post": 540,
+   "t_is": 3.8276326807191405,
+   "dsr": 0.9971233908871714,
+   "dsr_z": 2.7615246001200418,
+   "n_trials": 8,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5819476491697625,
+   "holds": true
+  },
+  {
+   "signal": "BMdec",
+   "year": 1992,
+   "n_is": 336,
+   "n_post": 396,
+   "t_is": 5.318440416627094,
+   "dsr": 0.9994332566369958,
+   "dsr_z": 3.255109454115305,
+   "n_trials": 37,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.6187189865897718,
+   "holds": true
+  },
+  {
+   "signal": "BookLeverage",
+   "year": 1992,
+   "n_is": 336,
+   "n_post": 396,
+   "t_is": 2.9875515383166054,
+   "dsr": 0.7907797840277948,
+   "dsr_z": 0.8091298988782429,
+   "n_trials": 37,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.011879726383416223,
+   "holds": false
+  },
+  {
+   "signal": "BPEBM",
+   "year": 2007,
+   "n_is": 468,
+   "n_post": 216,
+   "t_is": 2.7786755689799647,
+   "dsr": 0.4930747097113572,
+   "dsr_z": -0.01736000037088875,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.001596753409987596,
+   "holds": false
+  },
+  {
+   "signal": "Cash",
+   "year": 2012,
+   "n_is": 456,
+   "n_post": 156,
+   "t_is": 2.9463824805738983,
+   "dsr": 0.5260286003283652,
+   "dsr_z": 0.0652903828979342,
+   "n_trials": 290,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.2214062864100646,
+   "holds": false
+  },
+  {
+   "signal": "CashProd",
+   "year": 2009,
+   "n_is": 492,
+   "n_post": 192,
+   "t_is": 3.2492333759550136,
+   "dsr": 0.643731153618117,
+   "dsr_z": 0.36845003781681385,
+   "n_trials": 257,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.2954825197953456,
+   "holds": false
+  },
+  {
+   "signal": "CBOperProf",
+   "year": 2016,
+   "n_is": 624,
+   "n_post": 108,
+   "t_is": 3.2951321118483756,
+   "dsr": 0.6426393179812234,
+   "dsr_z": 0.36552256753308926,
+   "n_trials": 331,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.1203092358082682,
+   "holds": true
+  },
+  {
+   "signal": "CF",
+   "year": 1994,
+   "n_is": 276,
+   "n_post": 372,
+   "t_is": 3.986651253558067,
+   "dsr": 0.9554561296020888,
+   "dsr_z": 1.700229630914313,
+   "n_trials": 45,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.41293136650440315,
+   "holds": false
+  },
+  {
+   "signal": "cfp",
+   "year": 2004,
+   "n_is": 300,
+   "n_post": 252,
+   "t_is": 1.9998923105123372,
+   "dsr": 0.26599938926754624,
+   "dsr_z": -0.6249577645203311,
+   "n_trials": 139,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 2.9363876201526713,
+   "holds": true
+  },
+  {
+   "signal": "ChangeInRecommendation",
+   "year": 2004,
+   "n_is": 61,
+   "n_post": 252,
+   "t_is": 6.657289726164087,
+   "dsr": 0.9998132410970172,
+   "dsr_z": 3.5581206098537796,
+   "n_trials": 139,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.25093185956041003,
+   "holds": false
+  },
+  {
+   "signal": "ChAssetTurnover",
+   "year": 2008,
+   "n_is": 228,
+   "n_post": 204,
+   "t_is": 3.6966639958877296,
+   "dsr": 0.793302829978568,
+   "dsr_z": 0.8179349364156269,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.30921660321920114,
+   "holds": false
+  },
+  {
+   "signal": "ChEQ",
+   "year": 2010,
+   "n_is": 528,
+   "n_post": 180,
+   "t_is": 4.294326828821998,
+   "dsr": 0.9435381848246843,
+   "dsr_z": 1.5851879814895533,
+   "n_trials": 266,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5898570481522245,
+   "holds": true
+  },
+  {
+   "signal": "ChForecastAccrual",
+   "year": 2004,
+   "n_is": 192,
+   "n_post": 252,
+   "t_is": 4.465025192096092,
+   "dsr": 0.9641530201998012,
+   "dsr_z": 1.801056598311093,
+   "n_trials": 139,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.26950895862189966,
+   "holds": false
+  },
+  {
+   "signal": "ChInv",
+   "year": 2002,
+   "n_is": 336,
+   "n_post": 276,
+   "t_is": 6.255621347639058,
+   "dsr": 0.9999219382102265,
+   "dsr_z": 3.7811212948049184,
+   "n_trials": 110,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.2591124266668022,
+   "holds": false
+  },
+  {
+   "signal": "ChInvIA",
+   "year": 1998,
+   "n_is": 180,
+   "n_post": 324,
+   "t_is": 5.504844461448693,
+   "dsr": 0.999187548751679,
+   "dsr_z": 3.1513991794321954,
+   "n_trials": 82,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.4168500566253923,
+   "holds": false
+  },
+  {
+   "signal": "ChNAnalyst",
+   "year": 2008,
+   "n_is": 284,
+   "n_post": 204,
+   "t_is": 1.968826874357993,
+   "dsr": 0.23075463992765993,
+   "dsr_z": -0.736363880420183,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.05565707652841504,
+   "holds": false
+  },
+  {
+   "signal": "ChNNCOA",
+   "year": 2008,
+   "n_is": 228,
+   "n_post": 204,
+   "t_is": 4.524274211766279,
+   "dsr": 0.9449648431365609,
+   "dsr_z": 1.5978771796226552,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.09707276566807245,
+   "holds": false
+  },
+  {
+   "signal": "ChNWC",
+   "year": 2008,
+   "n_is": 228,
+   "n_post": 204,
+   "t_is": 2.613026399543955,
+   "dsr": 0.4114837761777566,
+   "dsr_z": -0.22372980545846038,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.37939524727282264,
+   "holds": false
+  },
+  {
+   "signal": "ChTax",
+   "year": 2011,
+   "n_is": 360,
+   "n_post": 168,
+   "t_is": 9.082563442941439,
+   "dsr": 0.9999999964717126,
+   "dsr_z": 5.7895726082612,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C4_in_sample_decay"
+   ],
+   "R": 0.40509878641659236,
+   "holds": false
+  },
+  {
+   "signal": "CitationsRD",
+   "year": 2013,
+   "n_is": 324,
+   "n_post": 144,
+   "t_is": 2.187908557220758,
+   "dsr": 0.23882832894156136,
+   "dsr_z": -0.7100765650902746,
+   "n_trials": 302,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7154157978279595,
+   "holds": true
+  },
+  {
+   "signal": "CompEquIss",
+   "year": 2006,
+   "n_is": 432,
+   "n_post": 228,
+   "t_is": 2.307034215977867,
+   "dsr": 0.3241970629994524,
+   "dsr_z": -0.45599423196122635,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.2625699258734855,
+   "holds": true
+  },
+  {
+   "signal": "CompositeDebtIssuance",
+   "year": 2008,
+   "n_is": 432,
+   "n_post": 204,
+   "t_is": 5.167449532603373,
+   "dsr": 0.9841368403775966,
+   "dsr_z": 2.1478418740466947,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.30686784677461015,
+   "holds": false
+  },
+  {
+   "signal": "ConvDebt",
+   "year": 2016,
+   "n_is": 336,
+   "n_post": 108,
+   "t_is": 4.2831892748174285,
+   "dsr": 0.8996073449272688,
+   "dsr_z": 1.2793173930788833,
+   "n_trials": 331,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5736789318833632,
+   "holds": true
+  },
+  {
+   "signal": "CoskewACX",
+   "year": 2006,
+   "n_is": 468,
+   "n_post": 228,
+   "t_is": 2.83827034583139,
+   "dsr": 0.5259881073132973,
+   "dsr_z": 0.06518866572747829,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.0439591435125362,
+   "holds": true
+  },
+  {
+   "signal": "CPVolSpread",
+   "year": 2009,
+   "n_is": 107,
+   "n_post": 157,
+   "t_is": 3.159664829588404,
+   "dsr": 0.6033393505203225,
+   "dsr_z": 0.26200018577988,
+   "n_trials": 257,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.4785705549102679,
+   "holds": false
+  },
+  {
+   "signal": "dVolCall",
+   "year": 2014,
+   "n_is": 190,
+   "n_post": 97,
+   "t_is": 2.9414624034665207,
+   "dsr": 0.5092717397223615,
+   "dsr_z": 0.023242897534125555,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 0.6656726367718334,
+   "holds": true
+  },
+  {
+   "signal": "dVolPut",
+   "year": 2014,
+   "n_is": 190,
+   "n_post": 97,
+   "t_is": 1.2887084015510144,
+   "dsr": 0.049349975093888304,
+   "dsr_z": -1.651189187809933,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.6191381618792001,
+   "holds": true
+  },
+  {
+   "signal": "dCPVolSpread",
+   "year": 2014,
+   "n_is": 190,
+   "n_post": 97,
+   "t_is": 7.470186296499215,
+   "dsr": 0.9999994360594163,
+   "dsr_z": 4.867903957855221,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C4_in_sample_decay"
+   ],
+   "R": 0.5096396717015594,
+   "holds": true
+  },
+  {
+   "signal": "CredRatDG",
+   "year": 2001,
+   "n_is": 156,
+   "n_post": 288,
+   "t_is": 2.4283259252052494,
+   "dsr": 0.4539900058900531,
+   "dsr_z": -0.115586816495457,
+   "n_trials": 105,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5370607649131854,
+   "holds": true
+  },
+  {
+   "signal": "CustomerMomentum",
+   "year": 2008,
+   "n_is": 300,
+   "n_post": 204,
+   "t_is": 3.080066533669644,
+   "dsr": 0.5924042085539648,
+   "dsr_z": 0.23373388108602292,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.46409919128318966,
+   "holds": false
+  },
+  {
+   "signal": "DelBreadth",
+   "year": 2002,
+   "n_is": 222,
+   "n_post": 276,
+   "t_is": 3.7171347863024082,
+   "dsr": 0.8690483356793841,
+   "dsr_z": 1.1219038380179813,
+   "n_trials": 110,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.4629909187064822,
+   "holds": false
+  },
+  {
+   "signal": "DelCOA",
+   "year": 2005,
+   "n_is": 480,
+   "n_post": 240,
+   "t_is": 5.9777827727429065,
+   "dsr": 0.9991469396531819,
+   "dsr_z": 3.1371272370178738,
+   "n_trials": 166,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.13911081166472647,
+   "holds": false
+  },
+  {
+   "signal": "DelCOL",
+   "year": 2005,
+   "n_is": 480,
+   "n_post": 240,
+   "t_is": 4.3578027933597205,
+   "dsr": 0.9493815018480276,
+   "dsr_z": 1.638886036632778,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.19743622382754503,
+   "holds": false
+  },
+  {
+   "signal": "DelEqu",
+   "year": 2005,
+   "n_is": 468,
+   "n_post": 240,
+   "t_is": 3.2769634983710385,
+   "dsr": 0.7303744130483366,
+   "dsr_z": 0.6139457542763632,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5307029320472808,
+   "holds": true
+  },
+  {
+   "signal": "DelFINL",
+   "year": 2005,
+   "n_is": 480,
+   "n_post": 240,
+   "t_is": 11.984116815123917,
+   "dsr": 0.9999999999999977,
+   "dsr_z": 7.834515240222592,
+   "n_trials": 166,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.2435749340498918,
+   "holds": false
+  },
+  {
+   "signal": "DelLTI",
+   "year": 2005,
+   "n_is": 480,
+   "n_post": 240,
+   "t_is": 2.5046090919441104,
+   "dsr": 0.4126197621995351,
+   "dsr_z": -0.22081109480254285,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.6776771821945392,
+   "holds": true
+  },
+  {
+   "signal": "DelNetFin",
+   "year": 2005,
+   "n_is": 480,
+   "n_post": 240,
+   "t_is": 8.781346920457747,
+   "dsr": 0.9999998575439728,
+   "dsr_z": 5.133163592583467,
+   "n_trials": 166,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.045491104040561586,
+   "holds": false
+  },
+  {
+   "signal": "DivInit",
+   "year": 1995,
+   "n_is": 300,
+   "n_post": 360,
+   "t_is": 5.541395930452272,
+   "dsr": 0.9994889001578554,
+   "dsr_z": 3.2843442815296364,
+   "n_trials": 49,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.48958336764353955,
+   "holds": false
+  },
+  {
+   "signal": "DivOmit",
+   "year": 1995,
+   "n_is": 300,
+   "n_post": 359,
+   "t_is": 3.1622496824402258,
+   "dsr": 0.8114931193852368,
+   "dsr_z": 0.8834119043011445,
+   "n_trials": 49,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 1.6533416611237721,
+   "holds": true
+  },
+  {
+   "signal": "DivSeason",
+   "year": 2013,
+   "n_is": 1019,
+   "n_post": 144,
+   "t_is": 14.460500836296108,
+   "dsr": 1.0,
+   "dsr_z": 10.482058617297067,
+   "n_trials": 302,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.2078277571328064,
+   "holds": false
+  },
+  {
+   "signal": "DivYieldST",
+   "year": 1979,
+   "n_is": 501,
+   "n_post": 552,
+   "t_is": 5.285573702600695,
+   "dsr": 0.9999959494087576,
+   "dsr_z": 4.4624923415448245,
+   "n_trials": 7,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 1.1176501006696595,
+   "holds": true
+  },
+  {
+   "signal": "dNoa",
+   "year": 2004,
+   "n_is": 468,
+   "n_post": 252,
+   "t_is": 9.379840289962528,
+   "dsr": 0.9999999999981256,
+   "dsr_z": 6.946343919682846,
+   "n_trials": 139,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.13032418352545871,
+   "holds": false
+  },
+  {
+   "signal": "DolVol",
+   "year": 1998,
+   "n_is": 360,
+   "n_post": 324,
+   "t_is": 2.8868170838655263,
+   "dsr": 0.6744445680974716,
+   "dsr_z": 0.45221949700241293,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.4847933221493254,
+   "holds": false
+  },
+  {
+   "signal": "EarningsConsistency",
+   "year": 2009,
+   "n_is": 384,
+   "n_post": 192,
+   "t_is": 2.464148521042303,
+   "dsr": 0.35275085726684735,
+   "dsr_z": -0.37790426425901125,
+   "n_trials": 257,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.6573486100120043,
+   "holds": true
+  },
+  {
+   "signal": "EarningsForecastDisparity",
+   "year": 2011,
+   "n_is": 288,
+   "n_post": 168,
+   "t_is": 4.301773122873558,
+   "dsr": 0.9028670411439483,
+   "dsr_z": 1.2980623292546796,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.32107439591899783,
+   "holds": false
+  },
+  {
+   "signal": "EarningsStreak",
+   "year": 2012,
+   "n_is": 276,
+   "n_post": 156,
+   "t_is": 10.453286888220156,
+   "dsr": 0.9999999991077668,
+   "dsr_z": 6.016301891961021,
+   "n_trials": 290,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.6124858591695616,
+   "holds": true
+  },
+  {
+   "signal": "EarningsSurprise",
+   "year": 1984,
+   "n_is": 96,
+   "n_post": 492,
+   "t_is": 4.91617639978868,
+   "dsr": 0.9918070475261387,
+   "dsr_z": 2.400204718597792,
+   "n_trials": 12,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.3567837138018594,
+   "holds": false
+  },
+  {
+   "signal": "EarnSupBig",
+   "year": 2007,
+   "n_is": 360,
+   "n_post": 216,
+   "t_is": 2.0938617865086906,
+   "dsr": 0.26121407787072115,
+   "dsr_z": -0.6396069611118682,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.9980612632481524,
+   "holds": true
+  },
+  {
+   "signal": "EBM",
+   "year": 2007,
+   "n_is": 468,
+   "n_post": 216,
+   "t_is": 4.055770112523315,
+   "dsr": 0.8990569418785662,
+   "dsr_z": 1.276196356639586,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 0.6938401608496494,
+   "holds": true
+  },
+  {
+   "signal": "EntMult",
+   "year": 2011,
+   "n_is": 564,
+   "n_post": 168,
+   "t_is": 5.547967689520617,
+   "dsr": 0.9951183670469192,
+   "dsr_z": 2.5841029061461005,
+   "n_trials": 282,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.27802387409395607,
+   "holds": false
+  },
+  {
+   "signal": "EP",
+   "year": 1977,
+   "n_is": 180,
+   "n_post": 576,
+   "t_is": 2.069717741619004,
+   "dsr": 0.8095870028778411,
+   "dsr_z": 0.8763753870236394,
+   "n_trials": 5,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5891244188287202,
+   "holds": true
+  },
+  {
+   "signal": "EquityDuration",
+   "year": 2004,
+   "n_is": 426,
+   "n_post": 252,
+   "t_is": 3.313343625180161,
+   "dsr": 0.7473079848877374,
+   "dsr_z": 0.6660423520192957,
+   "n_trials": 139,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.08780461578965862,
+   "holds": false
+  },
+  {
+   "signal": "ExchSwitch",
+   "year": 1995,
+   "n_is": 338,
+   "n_post": 360,
+   "t_is": 2.949563667398583,
+   "dsr": 0.7480808443590358,
+   "dsr_z": 0.6684626570490669,
+   "n_trials": 49,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.67563957609659,
+   "holds": true
+  },
+  {
+   "signal": "ExclExp",
+   "year": 2003,
+   "n_is": 144,
+   "n_post": 264,
+   "t_is": 2.878033417451595,
+   "dsr": 0.6034052015341946,
+   "dsr_z": 0.2621710172969266,
+   "n_trials": 119,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.31902593009617936,
+   "holds": false
+  },
+  {
+   "signal": "FEPS",
+   "year": 2006,
+   "n_is": 240,
+   "n_post": 228,
+   "t_is": 3.0780471899754063,
+   "dsr": 0.6127671705693924,
+   "dsr_z": 0.2865385671438508,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3627527231584079,
+   "holds": false
+  },
+  {
+   "signal": "fgr5yrLag",
+   "year": 1996,
+   "n_is": 96,
+   "n_post": 348,
+   "t_is": 2.0774918713511963,
+   "dsr": 0.3887778143918122,
+   "dsr_z": -0.28250589273020227,
+   "n_trials": 62,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.012621669233999695,
+   "holds": false
+  },
+  {
+   "signal": "FirmAgeMom",
+   "year": 2006,
+   "n_is": 228,
+   "n_post": 228,
+   "t_is": 5.7485008701058,
+   "dsr": 0.9975154328941865,
+   "dsr_z": 2.8090278864385345,
+   "n_trials": 203,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.3704813353258687,
+   "holds": false
+  },
+  {
+   "signal": "ForecastDispersion",
+   "year": 2002,
+   "n_is": 299,
+   "n_post": 276,
+   "t_is": 3.5487074010515505,
+   "dsr": 0.8160812384780696,
+   "dsr_z": 0.9005313997620976,
+   "n_trials": 110,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.4035901742691583,
+   "holds": false
+  },
+  {
+   "signal": "Frontier",
+   "year": 2009,
+   "n_is": 288,
+   "n_post": 192,
+   "t_is": 6.196747205711203,
+   "dsr": 0.9996892072640915,
+   "dsr_z": 3.4220164745587005,
+   "n_trials": 257,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.2099469529389525,
+   "holds": false
+  },
+  {
+   "signal": "GP",
+   "year": 2013,
+   "n_is": 576,
+   "n_post": 144,
+   "t_is": 2.4169378912274646,
+   "dsr": 0.31513128560897735,
+   "dsr_z": -0.48135731102321033,
+   "n_trials": 302,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 2.9454524675114073,
+   "holds": true
+  },
+  {
+   "signal": "GrAdExp",
+   "year": 2014,
+   "n_is": 444,
+   "n_post": 132,
+   "t_is": 3.7434376968032494,
+   "dsr": 0.7929408478116549,
+   "dsr_z": 0.8166677880648109,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.03964440905540551,
+   "holds": false
+  },
+  {
+   "signal": "grcapx",
+   "year": 2006,
+   "n_is": 288,
+   "n_post": 228,
+   "t_is": 5.150780955834177,
+   "dsr": 0.9917900666451785,
+   "dsr_z": 2.3994467755187796,
+   "n_trials": 203,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.4012659362833306,
+   "holds": false
+  },
+  {
+   "signal": "grcapx3y",
+   "year": 2006,
+   "n_is": 288,
+   "n_post": 228,
+   "t_is": 4.81449272867485,
+   "dsr": 0.983646623047095,
+   "dsr_z": 2.1356646967812236,
+   "n_trials": 203,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.13061153291979813,
+   "holds": false
+  },
+  {
+   "signal": "Herf",
+   "year": 2006,
+   "n_is": 468,
+   "n_post": 228,
+   "t_is": 2.4126275782076205,
+   "dsr": 0.34297774094355626,
+   "dsr_z": -0.4043498375844983,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.6108620474041301,
+   "holds": false
+  },
+  {
+   "signal": "HerfBE",
+   "year": 2006,
+   "n_is": 468,
+   "n_post": 228,
+   "t_is": 2.01381472746436,
+   "dsr": 0.1850530270796064,
+   "dsr_z": -0.896274725923628,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -1.0773898818228573,
+   "holds": false
+  },
+  {
+   "signal": "hire",
+   "year": 2014,
+   "n_is": 546,
+   "n_post": 132,
+   "t_is": 5.628421243017802,
+   "dsr": 0.997445225365653,
+   "dsr_z": 2.800044939755707,
+   "n_trials": 316,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.16827291721591933,
+   "holds": false
+  },
+  {
+   "signal": "IdioVol3F",
+   "year": 2006,
+   "n_is": 456,
+   "n_post": 228,
+   "t_is": 3.1770344973275564,
+   "dsr": 0.6539508567204493,
+   "dsr_z": 0.3960091386057617,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.2556162993627255,
+   "holds": false
+  },
+  {
+   "signal": "IdioVolAHT",
+   "year": 2003,
+   "n_is": 264,
+   "n_post": 264,
+   "t_is": 2.5320721610245767,
+   "dsr": 0.4754210618368684,
+   "dsr_z": -0.06164929018214244,
+   "n_trials": 119,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.17605752961186702,
+   "holds": false
+  },
+  {
+   "signal": "Illiquidity",
+   "year": 2002,
+   "n_is": 408,
+   "n_post": 276,
+   "t_is": 2.773672585772176,
+   "dsr": 0.5831306994764515,
+   "dsr_z": 0.20990912388013225,
+   "n_trials": 110,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 0.1176934732760235,
+   "holds": false
+  },
+  {
+   "signal": "IndIPO",
+   "year": 1991,
+   "n_is": 152,
+   "n_post": 408,
+   "t_is": 2.2612187073313557,
+   "dsr": 0.5717836962321123,
+   "dsr_z": 0.18091714960965743,
+   "n_trials": 30,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7421786516864968,
+   "holds": true
+  },
+  {
+   "signal": "IndMom",
+   "year": 1999,
+   "n_is": 396,
+   "n_post": 312,
+   "t_is": 2.342941286486009,
+   "dsr": 0.4504215241357684,
+   "dsr_z": -0.12459643827196255,
+   "n_trials": 84,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.4009082437146214,
+   "holds": true
+  },
+  {
+   "signal": "IndRetBig",
+   "year": 2007,
+   "n_is": 360,
+   "n_post": 216,
+   "t_is": 9.791490179988365,
+   "dsr": 0.9999999996959835,
+   "dsr_z": 6.188334237890732,
+   "n_trials": 217,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.3467785340863835,
+   "holds": false
+  },
+  {
+   "signal": "IntanBM",
+   "year": 2006,
+   "n_is": 432,
+   "n_post": 228,
+   "t_is": 2.2760583337004334,
+   "dsr": 0.30616603040515833,
+   "dsr_z": -0.506747409597305,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.20498999434138632,
+   "holds": false
+  },
+  {
+   "signal": "IntanCFP",
+   "year": 2006,
+   "n_is": 432,
+   "n_post": 228,
+   "t_is": 3.2741714571384195,
+   "dsr": 0.7023724252766855,
+   "dsr_z": 0.5312361437221461,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3207060287836705,
+   "holds": false
+  },
+  {
+   "signal": "IntanEP",
+   "year": 2006,
+   "n_is": 432,
+   "n_post": 228,
+   "t_is": 2.9874051787159086,
+   "dsr": 0.5848783355327104,
+   "dsr_z": 0.21438950021860725,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.2757819062947257,
+   "holds": false
+  },
+  {
+   "signal": "IntanSP",
+   "year": 2006,
+   "n_is": 432,
+   "n_post": 228,
+   "t_is": 3.5811400940273663,
+   "dsr": 0.8159385599057675,
+   "dsr_z": 0.8999950589348705,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7107855207939935,
+   "holds": true
+  },
+  {
+   "signal": "IntMom",
+   "year": 2012,
+   "n_is": 1008,
+   "n_post": 156,
+   "t_is": 6.057204481950347,
+   "dsr": 0.991189310091723,
+   "dsr_z": 2.373479319382136,
+   "n_trials": 290,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.4621017139504787,
+   "holds": false
+  },
+  {
+   "signal": "Investment",
+   "year": 2004,
+   "n_is": 288,
+   "n_post": 252,
+   "t_is": 2.131557022826409,
+   "dsr": 0.3039400935069828,
+   "dsr_z": -0.5131016934445554,
+   "n_trials": 139,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.6926705718164989,
+   "holds": true
+  },
+  {
+   "signal": "InvestPPEInv",
+   "year": 2008,
+   "n_is": 432,
+   "n_post": 204,
+   "t_is": 7.9478210365402004,
+   "dsr": 0.9999999545942967,
+   "dsr_z": 5.344211657729148,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.2381028028487369,
+   "holds": false
+  },
+  {
+   "signal": "InvGrowth",
+   "year": 2012,
+   "n_is": 540,
+   "n_post": 156,
+   "t_is": 7.43091124837357,
+   "dsr": 0.9999988685102316,
+   "dsr_z": 4.728398275989558,
+   "n_trials": 290,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.4184285993377816,
+   "holds": false
+  },
+  {
+   "signal": "iomom_cust",
+   "year": 2010,
+   "n_is": 239,
+   "n_post": 180,
+   "t_is": 1.5578337727865463,
+   "dsr": 0.11746946812791481,
+   "dsr_z": -1.1877321928991231,
+   "n_trials": 266,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.2682519487204833,
+   "holds": false
+  },
+  {
+   "signal": "iomom_supp",
+   "year": 2010,
+   "n_is": 239,
+   "n_post": 180,
+   "t_is": 2.9140906039152905,
+   "dsr": 0.5182048603384944,
+   "dsr_z": 0.04564866649358682,
+   "n_trials": 266,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.1057037535733666,
+   "holds": false
+  },
+  {
+   "signal": "Leverage",
+   "year": 1988,
+   "n_is": 360,
+   "n_post": 444,
+   "t_is": 2.6669839827026864,
+   "dsr": 0.8022851571269971,
+   "dsr_z": 0.8498118762140032,
+   "n_trials": 18,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7659346354453662,
+   "holds": true
+  },
+  {
+   "signal": "LRreversal",
+   "year": 1985,
+   "n_is": 648,
+   "n_post": 480,
+   "t_is": 3.140223154928179,
+   "dsr": 0.9679152112558344,
+   "dsr_z": 1.8509998305061437,
+   "n_trials": 15,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5687468449059737,
+   "holds": true
+  },
+  {
+   "signal": "MaxRet",
+   "year": 2011,
+   "n_is": 528,
+   "n_post": 168,
+   "t_is": 2.6405104041018066,
+   "dsr": 0.40861722639217224,
+   "dsr_z": -0.2311034270464294,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.12203444927805866,
+   "holds": false
+  },
+  {
+   "signal": "MeanRankRevGrowth",
+   "year": 1994,
+   "n_is": 276,
+   "n_post": 372,
+   "t_is": 3.90083971186387,
+   "dsr": 0.9509950156266802,
+   "dsr_z": 1.6545787904037177,
+   "n_trials": 45,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.06368019661986829,
+   "holds": false
+  },
+  {
+   "signal": "Mom12m",
+   "year": 1993,
+   "n_is": 312,
+   "n_post": 384,
+   "t_is": 4.264560521728295,
+   "dsr": 0.9566207399596908,
+   "dsr_z": 1.712750120458589,
+   "n_trials": 40,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.7027380695785517,
+   "holds": true
+  },
+  {
+   "signal": "Mom12mOffSeason",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 4.31144153733705,
+   "dsr": 0.8665229061166573,
+   "dsr_z": 1.1101040603617993,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.729467050284555,
+   "holds": true
+  },
+  {
+   "signal": "Mom6m",
+   "year": 1993,
+   "n_is": 312,
+   "n_post": 384,
+   "t_is": 3.4474813318998994,
+   "dsr": 0.8444622174117746,
+   "dsr_z": 1.0129677504917576,
+   "n_trials": 40,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.1211262101503243,
+   "holds": true
+  },
+  {
+   "signal": "Mom6mJunk",
+   "year": 2007,
+   "n_is": 228,
+   "n_post": 216,
+   "t_is": 4.14941890350325,
+   "dsr": 0.8675547934526853,
+   "dsr_z": 1.114906681770746,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.26620381946575217,
+   "holds": false
+  },
+  {
+   "signal": "MomOffSeason",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 5.17068696869853,
+   "dsr": 0.9984518730726935,
+   "dsr_z": 2.9580166638192646,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.21615151426368315,
+   "holds": false
+  },
+  {
+   "signal": "MomOffSeason06YrPlus",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 5.0017684876339,
+   "dsr": 0.9841128408945383,
+   "dsr_z": 2.147238260035689,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5206039718306239,
+   "holds": true
+  },
+  {
+   "signal": "MomOffSeason16YrPlus",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 2.3980515428519635,
+   "dsr": 0.32358512082210633,
+   "dsr_z": -0.45769686359444056,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.668400392969605,
+   "holds": true
+  },
+  {
+   "signal": "MomRev",
+   "year": 2006,
+   "n_is": 444,
+   "n_post": 228,
+   "t_is": 4.284134680240219,
+   "dsr": 0.8637228578955043,
+   "dsr_z": 1.0971992883254786,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.022172301586427374,
+   "holds": false
+  },
+  {
+   "signal": "MomSeason",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 5.912930271109813,
+   "dsr": 0.9995530771655635,
+   "dsr_z": 3.321969178329304,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": -0.1145347319932777,
+   "holds": false
+  },
+  {
+   "signal": "MomSeason06YrPlus",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 6.008898690413049,
+   "dsr": 0.9997126140335085,
+   "dsr_z": 3.443248020286332,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": -0.06046297239825229,
+   "holds": false
+  },
+  {
+   "signal": "MomSeason11YrPlus",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 6.778053490870351,
+   "dsr": 0.9999848672017528,
+   "dsr_z": 4.171458664240153,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.014271754680086795,
+   "holds": false
+  },
+  {
+   "signal": "MomSeason16YrPlus",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 5.18108178472307,
+   "dsr": 0.9960151667606062,
+   "dsr_z": 2.653352199674529,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5822911039600097,
+   "holds": true
+  },
+  {
+   "signal": "MomSeasonShort",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 8.575544076549308,
+   "dsr": 0.999999999883397,
+   "dsr_z": 6.33770951922986,
+   "n_trials": 248,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.08119907541946561,
+   "holds": false
+  },
+  {
+   "signal": "MomVol",
+   "year": 2000,
+   "n_is": 372,
+   "n_post": 300,
+   "t_is": 5.124857611866776,
+   "dsr": 0.9857240198513559,
+   "dsr_z": 2.189617892301783,
+   "n_trials": 88,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.7937181301604785,
+   "holds": true
+  },
+  {
+   "signal": "MS",
+   "year": 2005,
+   "n_is": 288,
+   "n_post": 240,
+   "t_is": 5.065778530433585,
+   "dsr": 0.9863025083163252,
+   "dsr_z": 2.2058431570479304,
+   "n_trials": 166,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5118351002106543,
+   "holds": true
+  },
+  {
+   "signal": "NetDebtFinance",
+   "year": 2006,
+   "n_is": 342,
+   "n_post": 228,
+   "t_is": 7.790101439460551,
+   "dsr": 0.9999989434327173,
+   "dsr_z": 4.742292276977754,
+   "n_trials": 203,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5583495677606642,
+   "holds": true
+  },
+  {
+   "signal": "NetDebtPrice",
+   "year": 2007,
+   "n_is": 462,
+   "n_post": 216,
+   "t_is": 3.645838966266142,
+   "dsr": 0.8276643694995316,
+   "dsr_z": 0.9449757412724784,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.4491803040831992,
+   "holds": false
+  },
+  {
+   "signal": "NetEquityFinance",
+   "year": 2006,
+   "n_is": 342,
+   "n_post": 228,
+   "t_is": 2.8530095730092384,
+   "dsr": 0.5285607629585944,
+   "dsr_z": 0.07165248035894622,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.4003570695988028,
+   "holds": true
+  },
+  {
+   "signal": "NetPayoutYield",
+   "year": 2007,
+   "n_is": 240,
+   "n_post": 216,
+   "t_is": 2.542831766611681,
+   "dsr": 0.40419552474953446,
+   "dsr_z": -0.2425022037068916,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.0752994803140437,
+   "holds": true
+  },
+  {
+   "signal": "NOA",
+   "year": 2004,
+   "n_is": 468,
+   "n_post": 252,
+   "t_is": 7.6373844817951255,
+   "dsr": 0.9999999659708557,
+   "dsr_z": 5.396223163599924,
+   "n_trials": 139,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.027213210535790913,
+   "holds": false
+  },
+  {
+   "signal": "OPLeverage",
+   "year": 2011,
+   "n_is": 552,
+   "n_post": 168,
+   "t_is": 2.564968257375653,
+   "dsr": 0.37429432976450316,
+   "dsr_z": -0.3205008850769157,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.4325871932232301,
+   "holds": false
+  },
+  {
+   "signal": "OptionVolume1",
+   "year": 2012,
+   "n_is": 178,
+   "n_post": 153,
+   "t_is": 2.0820084281414633,
+   "dsr": 0.22399252379484397,
+   "dsr_z": -0.7587785357806771,
+   "n_trials": 290,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.011827962695522562,
+   "holds": false
+  },
+  {
+   "signal": "OrderBacklog",
+   "year": 2003,
+   "n_is": 228,
+   "n_post": 264,
+   "t_is": 3.4353197201971377,
+   "dsr": 0.831522343174049,
+   "dsr_z": 0.9601985158928122,
+   "n_trials": 119,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.7013984504468002,
+   "holds": false
+  },
+  {
+   "signal": "OrderBacklogChg",
+   "year": 2007,
+   "n_is": 330,
+   "n_post": 216,
+   "t_is": 2.4189351192453303,
+   "dsr": 0.3507046687127281,
+   "dsr_z": -0.38341870378356063,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.7713100529220358,
+   "holds": true
+  },
+  {
+   "signal": "OrgCap",
+   "year": 2013,
+   "n_is": 468,
+   "n_post": 144,
+   "t_is": 2.7830747337039843,
+   "dsr": 0.45335308508541816,
+   "dsr_z": -0.11719419092290062,
+   "n_trials": 302,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.6659834434566636,
+   "holds": true
+  },
+  {
+   "signal": "OScore",
+   "year": 1998,
+   "n_is": 180,
+   "n_post": 324,
+   "t_is": 3.435946991293294,
+   "dsr": 0.8014465736769463,
+   "dsr_z": 0.8467995616062554,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.9491941554183899,
+   "holds": true
+  },
+  {
+   "signal": "PayoutYield",
+   "year": 2007,
+   "n_is": 240,
+   "n_post": 216,
+   "t_is": 4.236748295408686,
+   "dsr": 0.9167984842506016,
+   "dsr_z": 1.383854433756095,
+   "n_trials": 217,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3881547014232204,
+   "holds": false
+  },
+  {
+   "signal": "PctAcc",
+   "year": 2011,
+   "n_is": 240,
+   "n_post": 168,
+   "t_is": 3.5878296889885304,
+   "dsr": 0.7565175593205788,
+   "dsr_z": 0.6951442895001857,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 0.04420466297238878,
+   "holds": false
+  },
+  {
+   "signal": "PctTotAcc",
+   "year": 2011,
+   "n_is": 240,
+   "n_post": 168,
+   "t_is": 4.788011814604625,
+   "dsr": 0.9621517319118569,
+   "dsr_z": 1.776220769952702,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C4_in_sample_decay"
+   ],
+   "R": 0.6163935600067229,
+   "holds": true
+  },
+  {
+   "signal": "Price",
+   "year": 1973,
+   "n_is": 480,
+   "n_post": 624,
+   "t_is": 3.1333449221439373,
+   "dsr": 0.9993946815510925,
+   "dsr_z": 3.236362136487297,
+   "n_trials": 3,
+   "verdict": "FAIL",
+   "flags": [
+    "C4_in_sample_decay"
+   ],
+   "R": 0.24121297316185483,
+   "holds": false
+  },
+  {
+   "signal": "PriceDelayRsq",
+   "year": 2005,
+   "n_is": 456,
+   "n_post": 236,
+   "t_is": 2.7159766309622584,
+   "dsr": 0.5035428957694558,
+   "dsr_z": 0.008880839446019459,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.4721440431382603,
+   "holds": false
+  },
+  {
+   "signal": "PS",
+   "year": 2000,
+   "n_is": 252,
+   "n_post": 300,
+   "t_is": 3.659375986897418,
+   "dsr": 0.8795444638267902,
+   "dsr_z": 1.172712611352332,
+   "n_trials": 88,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5288043264867577,
+   "holds": true
+  },
+  {
+   "signal": "RD",
+   "year": 2001,
+   "n_is": 252,
+   "n_post": 288,
+   "t_is": 5.830068534126221,
+   "dsr": 0.9999222535444523,
+   "dsr_z": 3.782128726669636,
+   "n_trials": 105,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.19857198399166012,
+   "holds": false
+  },
+  {
+   "signal": "RDAbility",
+   "year": 2013,
+   "n_is": 360,
+   "n_post": 144,
+   "t_is": 1.674567483132004,
+   "dsr": 0.10749105319043328,
+   "dsr_z": -1.2399818528851032,
+   "n_trials": 302,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.151282243343254,
+   "holds": true
+  },
+  {
+   "signal": "RDcap",
+   "year": 2011,
+   "n_is": 330,
+   "n_post": 168,
+   "t_is": 2.113340528880555,
+   "dsr": 0.20047512516031535,
+   "dsr_z": -0.8399253372370189,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.4509910333479415,
+   "holds": false
+  },
+  {
+   "signal": "RDIPO",
+   "year": 2006,
+   "n_is": 192,
+   "n_post": 228,
+   "t_is": 2.7040529420920896,
+   "dsr": 0.4737572225326375,
+   "dsr_z": -0.06582840034389713,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.9810848832315404,
+   "holds": true
+  },
+  {
+   "signal": "RDS",
+   "year": 2011,
+   "n_is": 336,
+   "n_post": 168,
+   "t_is": 4.047998822392624,
+   "dsr": 0.8864266084524285,
+   "dsr_z": 1.2077413092694336,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.20637163161500502,
+   "holds": false
+  },
+  {
+   "signal": "RealizedVol",
+   "year": 2006,
+   "n_is": 456,
+   "n_post": 228,
+   "t_is": 2.5860677343746623,
+   "dsr": 0.42828477328612685,
+   "dsr_z": -0.18074269284888642,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.07791163601257382,
+   "holds": false
+  },
+  {
+   "signal": "Recomm_ShortInterest",
+   "year": 2011,
+   "n_is": 156,
+   "n_post": 168,
+   "t_is": 3.0094312503030296,
+   "dsr": 0.5470523398643286,
+   "dsr_z": 0.11821750494948462,
+   "n_trials": 282,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.44265206416445724,
+   "holds": false
+  },
+  {
+   "signal": "ResidualMomentum",
+   "year": 2011,
+   "n_is": 955,
+   "n_post": 168,
+   "t_is": 8.668014142274627,
+   "dsr": 0.9999893675925111,
+   "dsr_z": 4.2511789735562315,
+   "n_trials": 282,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.3064189963052846,
+   "holds": false
+  },
+  {
+   "signal": "retConglomerate",
+   "year": 2012,
+   "n_is": 396,
+   "n_post": 156,
+   "t_is": 6.601384715422553,
+   "dsr": 0.9999264087353092,
+   "dsr_z": 3.795775695092878,
+   "n_trials": 290,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.3639052910666262,
+   "holds": false
+  },
+  {
+   "signal": "ReturnSkew",
+   "year": 2015,
+   "n_is": 600,
+   "n_post": 120,
+   "t_is": 5.611060134091151,
+   "dsr": 0.9842814875497717,
+   "dsr_z": 2.1514965872433214,
+   "n_trials": 320,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.6360976384370536,
+   "holds": true
+  },
+  {
+   "signal": "ReturnSkew3F",
+   "year": 2015,
+   "n_is": 600,
+   "n_post": 120,
+   "t_is": 4.632509120404986,
+   "dsr": 0.9294465198840485,
+   "dsr_z": 1.4716812979201623,
+   "n_trials": 320,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.6856277726229785,
+   "holds": true
+  },
+  {
+   "signal": "REV6",
+   "year": 1996,
+   "n_is": 192,
+   "n_post": 348,
+   "t_is": 8.840864326671575,
+   "dsr": 0.999998567178232,
+   "dsr_z": 4.68022206568108,
+   "n_trials": 62,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.47692451770556615,
+   "holds": false
+  },
+  {
+   "signal": "RevenueSurprise",
+   "year": 2006,
+   "n_is": 204,
+   "n_post": 228,
+   "t_is": 5.741422003778093,
+   "dsr": 0.9749923434995451,
+   "dsr_z": 1.9598329979962459,
+   "n_trials": 203,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5078644903365664,
+   "holds": true
+  },
+  {
+   "signal": "RIO_Disp",
+   "year": 2005,
+   "n_is": 288,
+   "n_post": 240,
+   "t_is": 2.5772477021670004,
+   "dsr": 0.44709125197737765,
+   "dsr_z": -0.13301375284087927,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5352949652325902,
+   "holds": true
+  },
+  {
+   "signal": "RIO_MB",
+   "year": 2005,
+   "n_is": 288,
+   "n_post": 240,
+   "t_is": 3.66000083526918,
+   "dsr": 0.8421304848831832,
+   "dsr_z": 1.0032525369243166,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.1079717090139708,
+   "holds": false
+  },
+  {
+   "signal": "RIO_Turnover",
+   "year": 2005,
+   "n_is": 288,
+   "n_post": 240,
+   "t_is": 2.79172300807785,
+   "dsr": 0.5344503627844888,
+   "dsr_z": 0.08646185921307917,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3590473688308732,
+   "holds": false
+  },
+  {
+   "signal": "RIO_Volatility",
+   "year": 2005,
+   "n_is": 288,
+   "n_post": 240,
+   "t_is": 4.087699381828437,
+   "dsr": 0.9126662813321055,
+   "dsr_z": 1.357358154941936,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7665897219395628,
+   "holds": true
+  },
+  {
+   "signal": "RIVolSpread",
+   "year": 2009,
+   "n_is": 107,
+   "n_post": 157,
+   "t_is": 2.164185840980823,
+   "dsr": 0.19723833718966038,
+   "dsr_z": -0.85152699472801,
+   "n_trials": 257,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.14934857574510668,
+   "holds": false
+  },
+  {
+   "signal": "roaq",
+   "year": 2010,
+   "n_is": 360,
+   "n_post": 180,
+   "t_is": 5.5088158476765114,
+   "dsr": 0.9808411513958083,
+   "dsr_z": 2.071439988038949,
+   "n_trials": 266,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.8580607149611099,
+   "holds": true
+  },
+  {
+   "signal": "sfe",
+   "year": 2001,
+   "n_is": 204,
+   "n_post": 288,
+   "t_is": 2.6442251384457522,
+   "dsr": 0.5349605562930811,
+   "dsr_z": 0.087745585401909,
+   "n_trials": 105,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.907880249699277,
+   "holds": true
+  },
+  {
+   "signal": "ShareIss1Y",
+   "year": 2008,
+   "n_is": 408,
+   "n_post": 204,
+   "t_is": 4.213961254384176,
+   "dsr": 0.8896311523624507,
+   "dsr_z": 1.2245688903173721,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.368399638040201,
+   "holds": true
+  },
+  {
+   "signal": "ShareIss5Y",
+   "year": 2006,
+   "n_is": 432,
+   "n_post": 228,
+   "t_is": 3.374201049718054,
+   "dsr": 0.7008022567000307,
+   "dsr_z": 0.5267092852643505,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.7048567525130314,
+   "holds": true
+  },
+  {
+   "signal": "ShareVol",
+   "year": 1998,
+   "n_is": 360,
+   "n_post": 324,
+   "t_is": 4.0013682140638736,
+   "dsr": 0.934363236202395,
+   "dsr_z": 1.5090988336408404,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.10544434679678971,
+   "holds": false
+  },
+  {
+   "signal": "Size",
+   "year": 1981,
+   "n_is": 594,
+   "n_post": 528,
+   "t_is": 2.7163046628781893,
+   "dsr": 0.939616098932905,
+   "dsr_z": 1.5515589068507465,
+   "n_trials": 9,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.09222692467145603,
+   "holds": false
+  },
+  {
+   "signal": "SmileSlope",
+   "year": 2011,
+   "n_is": 119,
+   "n_post": 133,
+   "t_is": 8.213279376928174,
+   "dsr": 0.9999999861843356,
+   "dsr_z": 5.555818870283027,
+   "n_trials": 282,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.4645820509925442,
+   "holds": false
+  },
+  {
+   "signal": "std_turn",
+   "year": 2001,
+   "n_is": 360,
+   "n_post": 288,
+   "t_is": 3.4448857536035025,
+   "dsr": 0.8041336580881893,
+   "dsr_z": 0.8564793615663092,
+   "n_trials": 105,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.10010197994541108,
+   "holds": false
+  },
+  {
+   "signal": "STreversal",
+   "year": 1990,
+   "n_is": 648,
+   "n_post": 420,
+   "t_is": 14.02873058555542,
+   "dsr": 1.0,
+   "dsr_z": 10.163007103406345,
+   "n_trials": 28,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5056714742505581,
+   "holds": true
+  },
+  {
+   "signal": "SurpriseRD",
+   "year": 2004,
+   "n_is": 336,
+   "n_post": 252,
+   "t_is": 2.992334388813988,
+   "dsr": 0.6593561578082254,
+   "dsr_z": 0.4107066033191696,
+   "n_trials": 139,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.14296348783785787,
+   "holds": false
+  },
+  {
+   "signal": "tang",
+   "year": 2009,
+   "n_is": 348,
+   "n_post": 192,
+   "t_is": 3.5847213112043765,
+   "dsr": 0.8185604502662883,
+   "dsr_z": 0.909892701009948,
+   "n_trials": 257,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.19183510607130025,
+   "holds": false
+  },
+  {
+   "signal": "Tax",
+   "year": 2004,
+   "n_is": 336,
+   "n_post": 252,
+   "t_is": 3.44025532724677,
+   "dsr": 0.7551362294015143,
+   "dsr_z": 0.690742237127197,
+   "n_trials": 139,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7198559569796297,
+   "holds": true
+  },
+  {
+   "signal": "TotalAccruals",
+   "year": 2005,
+   "n_is": 480,
+   "n_post": 240,
+   "t_is": 2.844013864801131,
+   "dsr": 0.5604814413241591,
+   "dsr_z": 0.15218995382580686,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.14438972556663962,
+   "holds": false
+  },
+  {
+   "signal": "TrendFactor",
+   "year": 2016,
+   "n_is": 1020,
+   "n_post": 108,
+   "t_is": 13.431800003293073,
+   "dsr": 1.0,
+   "dsr_z": 9.52505596140959,
+   "n_trials": 331,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.24163981414095057,
+   "holds": false
+  },
+  {
+   "signal": "VolSD",
+   "year": 2001,
+   "n_is": 360,
+   "n_post": 288,
+   "t_is": 2.83758757754688,
+   "dsr": 0.6102912220908291,
+   "dsr_z": 0.28007813965407946,
+   "n_trials": 105,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": -0.04880703087406073,
+   "holds": false
+  },
+  {
+   "signal": "XFIN",
+   "year": 2006,
+   "n_is": 342,
+   "n_post": 228,
+   "t_is": 4.658098456012399,
+   "dsr": 0.954097397890264,
+   "dsr_z": 1.6859511734227974,
+   "n_trials": 203,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 1.1500551066043747,
+   "holds": true
+  },
+  {
+   "signal": "zerotrade6M",
+   "year": 2006,
+   "n_is": 528,
+   "n_post": 228,
+   "t_is": 3.318100234158292,
+   "dsr": 0.7045822409001719,
+   "dsr_z": 0.5376256501494745,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3445054242017961,
+   "holds": false
+  },
+  {
+   "signal": "zerotrade1M",
+   "year": 2006,
+   "n_is": 528,
+   "n_post": 228,
+   "t_is": 3.699811822537245,
+   "dsr": 0.8219451193495637,
+   "dsr_z": 0.9228032222869891,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.32251072224770105,
+   "holds": false
+  },
+  {
+   "signal": "zerotrade12M",
+   "year": 2006,
+   "n_is": 528,
+   "n_post": 228,
+   "t_is": 3.412978752657296,
+   "dsr": 0.7357452231398689,
+   "dsr_z": 0.6302828314657528,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.20128343631333348,
+   "holds": false
+  },
+  {
+   "signal": "AdExp",
+   "year": 2001,
+   "n_is": 264,
+   "n_post": 288,
+   "t_is": 3.244485968698229,
+   "dsr": 0.7558908349749796,
+   "dsr_z": 0.6931453662407788,
+   "n_trials": 105,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3713280262820924,
+   "holds": false
+  },
+  {
+   "signal": "AgeIPO",
+   "year": 1991,
+   "n_is": 84,
+   "n_post": 408,
+   "t_is": 4.688828977247852,
+   "dsr": 0.9904739400580267,
+   "dsr_z": 2.344509603244037,
+   "n_trials": 30,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.41725711384546305,
+   "holds": false
+  },
+  {
+   "signal": "AnalystValue",
+   "year": 1998,
+   "n_is": 210,
+   "n_post": 324,
+   "t_is": 1.4574629619290964,
+   "dsr": 0.1564300204923051,
+   "dsr_z": -1.009238970687864,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.4904825775857256,
+   "holds": true
+  },
+  {
+   "signal": "AOP",
+   "year": 1998,
+   "n_is": 210,
+   "n_post": 324,
+   "t_is": 1.9936737374771183,
+   "dsr": 0.3171208295363389,
+   "dsr_z": -0.47576520811455475,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.00604736867215246,
+   "holds": false
+  },
+  {
+   "signal": "Beta",
+   "year": 1973,
+   "n_is": 480,
+   "n_post": 624,
+   "t_is": 1.759994434803377,
+   "dsr": 0.8376642584228734,
+   "dsr_z": 0.9849034814037885,
+   "n_trials": 3,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.40548092804229136,
+   "holds": false
+  },
+  {
+   "signal": "BetaFP",
+   "year": 2014,
+   "n_is": 1008,
+   "n_post": 132,
+   "t_is": 0.07156465805986409,
+   "dsr": 0.002205856131558755,
+   "dsr_z": -2.847117159845409,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -3.0,
+   "holds": false
+  },
+  {
+   "signal": "BidAskSpread",
+   "year": 1986,
+   "n_is": 240,
+   "n_post": 468,
+   "t_is": 1.695915980072024,
+   "dsr": 0.45225346425177876,
+   "dsr_z": -0.11996998019443099,
+   "n_trials": 16,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.026998802869082444,
+   "holds": false
+  },
+  {
+   "signal": "BrandInvest",
+   "year": 2014,
+   "n_is": 432,
+   "n_post": 132,
+   "t_is": 2.030801671821096,
+   "dsr": 0.16805833507030266,
+   "dsr_z": -0.9618664962713881,
+   "n_trials": 316,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -1.1536897024161181,
+   "holds": false
+  },
+  {
+   "signal": "Coskewness",
+   "year": 2000,
+   "n_is": 360,
+   "n_post": 300,
+   "t_is": 2.185267416199253,
+   "dsr": 0.37564031796405106,
+   "dsr_z": -0.31695119387923126,
+   "n_trials": 88,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.213426157475359,
+   "holds": true
+  },
+  {
+   "signal": "DebtIssuance",
+   "year": 1999,
+   "n_is": 180,
+   "n_post": 312,
+   "t_is": 2.7928039945518552,
+   "dsr": 0.6113968929178376,
+   "dsr_z": 0.28296167708665854,
+   "n_trials": 84,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5915708426306656,
+   "holds": true
+  },
+  {
+   "signal": "DelDRC",
+   "year": 2013,
+   "n_is": 72,
+   "n_post": 144,
+   "t_is": 1.673392791295592,
+   "dsr": 0.04407807148347931,
+   "dsr_z": -1.7052052942755864,
+   "n_trials": 302,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.3603118011005256,
+   "holds": false
+  },
+  {
+   "signal": "FR",
+   "year": 2006,
+   "n_is": 258,
+   "n_post": 228,
+   "t_is": 1.5805940438502304,
+   "dsr": 0.12917953184704972,
+   "dsr_z": -1.1302780902531382,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -1.4579524897574916,
+   "holds": false
+  },
+  {
+   "signal": "GrLTNOA",
+   "year": 2003,
+   "n_is": 360,
+   "n_post": 264,
+   "t_is": 3.590590389465986,
+   "dsr": 0.8260870071989667,
+   "dsr_z": 0.9388145142511063,
+   "n_trials": 119,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.19667123908059503,
+   "holds": false
+  },
+  {
+   "signal": "GrSaleToGrInv",
+   "year": 1998,
+   "n_is": 180,
+   "n_post": 324,
+   "t_is": 3.2347496453124682,
+   "dsr": 0.7553432140072922,
+   "dsr_z": 0.6914010061378012,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.10129436377033213,
+   "holds": false
+  },
+  {
+   "signal": "HerfAsset",
+   "year": 2006,
+   "n_is": 468,
+   "n_post": 228,
+   "t_is": 1.6296653809231658,
+   "dsr": 0.09179317703269191,
+   "dsr_z": -1.3297933910127537,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -1.730238453424285,
+   "holds": false
+  },
+  {
+   "signal": "High52",
+   "year": 2004,
+   "n_is": 468,
+   "n_post": 252,
+   "t_is": 1.5967416870253883,
+   "dsr": 0.17444756622421514,
+   "dsr_z": -0.9367345246595674,
+   "n_trials": 139,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.6025501791630747,
+   "holds": true
+  },
+  {
+   "signal": "IO_ShortInterest",
+   "year": 2005,
+   "n_is": 276,
+   "n_post": 240,
+   "t_is": 3.0028441026373685,
+   "dsr": 0.6137931629791099,
+   "dsr_z": 0.2892191554186623,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 2.517183677643157,
+   "holds": true
+  },
+  {
+   "signal": "MomOffSeason11YrPlus",
+   "year": 2008,
+   "n_is": 456,
+   "n_post": 204,
+   "t_is": 1.9483774129512306,
+   "dsr": 0.18076011481601284,
+   "dsr_z": -0.9124721387674858,
+   "n_trials": 248,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.4676480055483834,
+   "holds": true
+  },
+  {
+   "signal": "MRreversal",
+   "year": 1985,
+   "n_is": 576,
+   "n_post": 480,
+   "t_is": 2.09516615122525,
+   "dsr": 0.6587086456171958,
+   "dsr_z": 0.4089413418373604,
+   "n_trials": 15,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.692433349999462,
+   "holds": true
+  },
+  {
+   "signal": "NumEarnIncrease",
+   "year": 2012,
+   "n_is": 276,
+   "n_post": 156,
+   "t_is": 6.525943332236891,
+   "dsr": 0.9986693447015029,
+   "dsr_z": 3.0043704607812853,
+   "n_trials": 290,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 0.5927339475936623,
+   "holds": true
+  },
+  {
+   "signal": "OperProf",
+   "year": 2006,
+   "n_is": 324,
+   "n_post": 228,
+   "t_is": 3.0313743051502815,
+   "dsr": 0.5928529697204739,
+   "dsr_z": 0.23489006537877719,
+   "n_trials": 203,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.4694705447444671,
+   "holds": false
+  },
+  {
+   "signal": "OperProfRD",
+   "year": 2016,
+   "n_is": 618,
+   "n_post": 108,
+   "t_is": 1.9545651832337683,
+   "dsr": 0.16537000968898652,
+   "dsr_z": -0.972624383479732,
+   "n_trials": 331,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 2.1554480730009615,
+   "holds": true
+  },
+  {
+   "signal": "OptionVolume2",
+   "year": 2012,
+   "n_is": 177,
+   "n_post": 153,
+   "t_is": 2.2434372629533397,
+   "dsr": 0.18990692065746723,
+   "dsr_z": -0.8782393505918304,
+   "n_trials": 290,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.26229813889426984,
+   "holds": false
+  },
+  {
+   "signal": "PredictedFE",
+   "year": 1998,
+   "n_is": 126,
+   "n_post": 324,
+   "t_is": 1.2501567684981043,
+   "dsr": 0.11362037488014998,
+   "dsr_z": -1.207497129787989,
+   "n_trials": 82,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.05821529244740039,
+   "holds": false
+  },
+  {
+   "signal": "PriceDelaySlope",
+   "year": 2005,
+   "n_is": 456,
+   "n_post": 236,
+   "t_is": 1.7601793166822792,
+   "dsr": 0.17295014752615645,
+   "dsr_z": -0.9425711640891864,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.872743677876242,
+   "holds": false
+  },
+  {
+   "signal": "PriceDelayTstat",
+   "year": 2005,
+   "n_is": 456,
+   "n_post": 236,
+   "t_is": 1.7619687074126642,
+   "dsr": 0.17401263185234184,
+   "dsr_z": -0.9384265175103309,
+   "n_trials": 166,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": -0.8143803920761207,
+   "holds": false
+  },
+  {
+   "signal": "ProbInformedTrading",
+   "year": 2002,
+   "n_is": 60,
+   "n_post": 132,
+   "t_is": 2.403744212537967,
+   "dsr": 0.42653452505607947,
+   "dsr_z": -0.1852039766793288,
+   "n_trials": 110,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.10573313357750445,
+   "holds": false
+  },
+  {
+   "signal": "realestate",
+   "year": 2010,
+   "n_is": 420,
+   "n_post": 180,
+   "t_is": 1.8113802936703873,
+   "dsr": 0.15150207694462836,
+   "dsr_z": -1.030012465662219,
+   "n_trials": 266,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.8391040769404767,
+   "holds": true
+  },
+  {
+   "signal": "RoE",
+   "year": 1996,
+   "n_is": 180,
+   "n_post": 348,
+   "t_is": 2.8718432727021903,
+   "dsr": 0.6921910605774951,
+   "dsr_z": 0.5020705732386829,
+   "n_trials": 62,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.0495551859498948,
+   "holds": true
+  },
+  {
+   "signal": "ShareRepurchase",
+   "year": 1995,
+   "n_is": 132,
+   "n_post": 360,
+   "t_is": 3.7850865238840634,
+   "dsr": 0.9026926647907141,
+   "dsr_z": 1.2970480037714749,
+   "n_trials": 49,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.922803083378704,
+   "holds": true
+  },
+  {
+   "signal": "ShortInterest",
+   "year": 2001,
+   "n_is": 216,
+   "n_post": 288,
+   "t_is": 5.208690483631201,
+   "dsr": 0.9926713491042987,
+   "dsr_z": 2.4407375679958263,
+   "n_trials": 105,
+   "verdict": "PASS",
+   "flags": [],
+   "R": 1.219642931658594,
+   "holds": true
+  },
+  {
+   "signal": "sinAlgo",
+   "year": 2009,
+   "n_is": 972,
+   "n_post": 192,
+   "t_is": 1.5176145595537793,
+   "dsr": 0.06797189704811388,
+   "dsr_z": -1.4910674234330612,
+   "n_trials": 257,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.5229155905525261,
+   "holds": true
+  },
+  {
+   "signal": "skew1",
+   "year": 2010,
+   "n_is": 119,
+   "n_post": 145,
+   "t_is": 3.0994380731753766,
+   "dsr": 0.5864816296729667,
+   "dsr_z": 0.2185036167325374,
+   "n_trials": 266,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 0.2859184092921261,
+   "holds": false
+  },
+  {
+   "signal": "SP",
+   "year": 1996,
+   "n_is": 156,
+   "n_post": 348,
+   "t_is": 2.8719064652624318,
+   "dsr": 0.6829145506712808,
+   "dsr_z": 0.47586452255506606,
+   "n_trials": 62,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge",
+    "C4_in_sample_decay"
+   ],
+   "R": 1.130986797452082,
+   "holds": true
+  },
+  {
+   "signal": "Spinoff",
+   "year": 1993,
+   "n_is": 288,
+   "n_post": 384,
+   "t_is": 2.1789741487007954,
+   "dsr": 0.49432226858491063,
+   "dsr_z": -0.014232442579230724,
+   "n_trials": 40,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.09057866509651948,
+   "holds": false
+  },
+  {
+   "signal": "VolMkt",
+   "year": 1996,
+   "n_is": 180,
+   "n_post": 348,
+   "t_is": 1.616322088775674,
+   "dsr": 0.23022485731131037,
+   "dsr_z": -0.7381065321769542,
+   "n_trials": 62,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 0.7941814215957353,
+   "holds": true
+  },
+  {
+   "signal": "VolumeTrend",
+   "year": 1996,
+   "n_is": 180,
+   "n_post": 348,
+   "t_is": 2.9789333456442164,
+   "dsr": 0.7207586835236164,
+   "dsr_z": 0.5850967962263328,
+   "n_trials": 62,
+   "verdict": "FAIL",
+   "flags": [
+    "C3_overfit_or_no_edge"
+   ],
+   "R": 1.180133399996609,
+   "holds": true
+  }
+ ]
+}
